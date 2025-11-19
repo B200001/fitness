@@ -158,11 +158,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
 
-Created by [Syedkaif29](https://github.com/Syedkaif29) - Built with ❤️ for the Full Stack Developer role assignment
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Google Gemini AI for text generation
 - ElevenLabs for voice synthesis
